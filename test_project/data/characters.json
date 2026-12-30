@@ -1,17 +1,17 @@
 [
   {
-    "name": "",
-    "age": 0,
-    "photo": "url"
+    "name": "Зед",
+    "age": 33,
+    "person_photo": "https://ddragon.leagueoflegends.com/cdn/img/champion/tiles/Zed_13.jpg"
   },
   {
-    "name": "",
-    "age": 0,
-    "photo": "url"
+    "name": "Ренгар",
+    "age": 181,
+    "person_photo": "https://ddragon.leagueoflegends.com/cdn/img/champion/tiles/Rengar_1.jpg"
   },
   {
-    "name": "",
-    "age": 0,
-    "photo": "url"
+    "name": "Грейвс",
+    "age": 38,
+    "person_photo": "https://ddragon.leagueoflegends.com/cdn/img/champion/tiles/Graves_3.jpg"
   }
 ]
